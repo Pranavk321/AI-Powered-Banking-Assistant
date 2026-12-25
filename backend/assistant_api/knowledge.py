@@ -1,0 +1,16 @@
+FAQS = [
+    {"question": "How can I open a bank account?", "answer": "To open an account, complete the bank's application, provide identity and address verification documents, choose an account type, and follow the bank's onboarding process.", "topic": "Account opening"},
+    {"question": "What is a savings account?", "answer": "A savings account is designed to keep money safely while usually earning interest. It may have balance rules and transaction limits set by the bank.", "topic": "Account types"},
+    {"question": "What is a current account?", "answer": "A current account is generally intended for frequent transactions and business use. Fees and features depend on the bank.", "topic": "Account types"},
+    {"question": "How do I deposit money?", "answer": "Money can commonly be deposited through a bank branch, cash deposit machine, cheque, or supported digital transfer. Availability depends on your bank.", "topic": "Deposits"},
+    {"question": "How do I withdraw money?", "answer": "Withdrawals may be made at a branch, ATM, or through supported digital services. Follow your bank's authentication and daily limit rules.", "topic": "Withdrawals"},
+    {"question": "How can I transfer money?", "answer": "Use your bank's approved transfer service, verify the recipient details carefully, and confirm the amount before authorizing. Never share OTPs or PINs.", "topic": "Transfers"},
+    {"question": "What is transaction history?", "answer": "Transaction history is a record of deposits, withdrawals, transfers, dates, and amounts associated with an account.", "topic": "Transactions"},
+    {"question": "How do I keep my account secure?", "answer": "Use a strong unique password, enable alerts and two-factor authentication where available, keep your app updated, and never share PINs, passwords, or OTPs.", "topic": "Security"},
+    {"question": "What should I do if I notice an unknown transaction?", "answer": "Contact your bank immediately through its official app, website, or phone number, secure your account, and follow the bank's dispute process.", "topic": "Security"},
+    {"question": "What is an OTP?", "answer": "An OTP is a one-time password used to verify certain actions. Treat it as confidential and never share it with anyone, including people claiming to be bank staff.", "topic": "Security"},
+    {"question": "What is a bank statement?", "answer": "A bank statement is an official record of account activity over a selected period, often including opening balance, transactions, and closing balance.", "topic": "Statements"},
+    {"question": "Why can a transfer be pending?", "answer": "A transfer may be pending due to processing time, network issues, bank checks, or service availability. Check the official transaction status and contact your bank if it remains unresolved.", "topic": "Transfers"},
+    {"question": "How do I change my password?", "answer": "Use the official banking app or website's password-change or reset option, verify your identity, and choose a strong password you do not reuse elsewhere.", "topic": "Security"},
+    {"question": "What is a minimum balance?", "answer": "A minimum balance is the amount a bank may require you to maintain in certain account types. Rules and possible charges vary by bank and account.", "topic": "Account rules"},
+]
